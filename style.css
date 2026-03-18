@@ -130,6 +130,20 @@ h2 {
 
 p { margin: 0 0 14px; color: var(--muted); }
 
+.section ul {
+  margin: 0;
+  padding-left: 22px;
+  color: var(--muted);
+}
+
+.section li {
+  margin-bottom: 8px;
+}
+
+.section li:last-child {
+  margin-bottom: 0;
+}
+
 .section-header {
   display: flex;
   align-items: baseline;
